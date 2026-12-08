@@ -15,7 +15,7 @@
         "text_TWBJMX": {
           "type": "text",
           "settings": {
-            "text": "<p>Now 25% OFF! Use Code FESTIVE25</p>",
+            "text": "<p>25% OFF! Use Code FESTIVE25</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
